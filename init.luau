@@ -1,5 +1,5 @@
--- Made by
 --!strict
+-- By VLANDRO for HD
 local RunService = game:GetService("RunService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 -- Location where stats will be stored
